@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+
+- Keep the internship deliverable as a standalone static HTML/CSS/JavaScript project under `public/`, embedded on `/` so one implementation powers both the preview and downloadable project.
